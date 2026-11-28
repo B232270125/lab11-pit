@@ -90,7 +90,7 @@ Starter дээр амьд үлдсэн мутантууд (PIT тайланга�
 `scholarship()` дахь `gpa >= 3.8`-г `gpa > 3.8` болгож гараар өөрчлөөд `mvn test` ажиллуулсан (results/mvn-test-manual-mutant.txt). Унасан тест:
 
 ```
-
+ScholarshipCalculatorTest.scholarship_100_boundaries:111 expected: <100> but was: <70>
 ```
 
 gpa = 3.8, credits = 15 үед 100 буцаах ёстой байтал 70 буцсан тул `scholarship_100_boundaries` тест мутантыг барьсан. Дараа нь `git restore src/main`-ээр кодыг буцаасан.
